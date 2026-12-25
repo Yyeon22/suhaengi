@@ -37,7 +37,7 @@ python -m scripts.evaluate accuracy    # data/samples/X.pdf 추출 결과를 dat
 ## 배포 (Streamlit Community Cloud)
 
 1. GitHub에 push한다. `.streamlit/secrets.toml`, `.env`, `.cache/`, `data/samples/`는 `.gitignore`로 올라가지 않는다.
-2. share.streamlit.io에서 저장소 `Yyeon222/suhaengi`, 브랜치 `main`, 파일 `app.py`를 고른다.
+2. share.streamlit.io에서 저장소 `Yyeon22/suhaengi`, 브랜치 `main`, 파일 `app.py`를 고른다.
 3. Advanced settings에서 Python 버전을 고른다. `requirements.txt`는 Python 3.14에서 확인한 버전으로 고정돼 있다. 3.14가 없으면 고를 수 있는 가장 높은 버전으로 하고, 배포 후 앱이 정상 동작하는지 확인한다.
 4. 같은 화면의 Secrets 칸에 아래 7개를 넣는다. 값은 로컬 `secrets.toml`과 같고, **`RESULT_CACHE`는 반드시 `"off"`**, `GOOGLE_REDIRECT_URI`는 배포 주소로 둔다.
 
